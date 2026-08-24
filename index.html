@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alid's Little Confession to Kim</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section class="opening" id="opening">
+
+        <div class="opening-card">
+
+            <div class="heart">
+                ♡
+            </div>
+
+            <p class="small-text">
+                A little something from Alid
+            </p>
+
+            <h1>
+                Alid's Little<br>
+                <span>Confession</span><br>
+                to Kim
+            </h1>
+
+            <p class="opening-desc">
+                Ada sesuatu yang ingin Alid<br>
+                sampaikan untuk Kim.
+            </p>
+
+            <button onclick="openLetter()">
+                Buka Surat
+                <span>→</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ISI WEBSITE -->
+    <main id="mainContent">
+
+        <!-- BAGIAN HERO -->
+        <section class="hero">
+
+            <p class="label">
+                FOR KIM
+            </p>
+
+            <h2>
+                Ada hal yang<br>
+                ingin aku<br>
+                sampaikan.
+            </h2>
+
+            <p class="hero-text">
+                Mungkin nggak semuanya bisa aku
+                ungkapkan secara langsung.
+            </p>
+
+        </section>
+
+
+        <!-- BAGIAN FOTO -->
+        <section class="photos">
+
+            <div class="section-title">
+
+                <p class="label">
+                    SOME PHOTO OF YOU THAT I LIKE
+                </p>
+
+                <h2>
+                    Beberapa Foto<br>
+                    yang aku aku liat begitu indah.
+                </h2>
+
+            </div>
+
+
+            <div class="photo-grid">
+
+                <div class="photo photo-big">
+                    <img src="images/foto1.jpg" alt="Foto Alid dan Kim">
+                </div>
+
+                <div class="photo">
+                    <img src="images/foto2.jpg" alt="Foto Alid dan Kim">
+                </div>
+
+                <div class="photo">
+                    <img src="images/foto3.jpg" alt="Foto Alid dan Kim">
+                </div>
+
+                <div class="photo photo-wide">
+                    <img src="images/foto4.jpg" alt="Foto Alid dan Kim">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BAGIAN CONFESSION -->
+        <section class="message">
+
+            <p class="label">
+                INI SAATNYA AKU CONFESSION
+            </p>
+
+            <div class="message-box">
+
+                <h2>
+                    Untuk Kim,<br>
+                    dari akuu.
+                </h2>
+
+                <div class="divider"></div>
+
+                <p>
+                    Ada banyak hal yang sebenarnya ingin aku
+                    sampaikan, tapi terkadang kata-kata terasa
+                    sulit untuk menjelaskan semuanya.
+                </p>
+
+                <p>
+                    Yang aku tahu, sejak ada Kim,
+                    ada banyak hal kecil yang terasa
+                    lebih berarti.
+                </p>
+
+                <p>
+                    Percakapan sederhana, perhatian kecil,
+                    dan waktu yang kita habiskan bersama
+                    adalah hal-hal yang aku hargai.
+                </p>
+
+                <p>
+                    Mungkin bagi Kim semuanya terlihat sederhana,
+                    tapi bagi aku, semuanya punya tempat
+                    tersendiri.
+                </p>
+
+                <p>
+                    Terima kasih karena sudah menjadi
+                    seseorang yang begitu berarti.
+                </p>
+
+                <p class="highlight">
+                    — Alid.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BAGIAN BALAS -->
+        <section class="question">
+
+            <div class="question-card">
+
+                <div class="heart-big">
+                    ♡
+                </div>
+
+                <p class="label">
+                    ONE LAST THING
+                </p>
+
+                <h2>
+                    Sekarang giliran<br>
+                    Kim.
+                </h2>
+
+                <p>
+                    Setelah membaca semuanya,
+                    aku ingin tahu satu hal...
+                </p>
+
+                <h3>
+                    Apa yang kamu rasakan saat ini?
+                </h3>
+
+                <button class="wa-button" onclick="replyWhatsApp()">
+                    💬 Balas Confess
+                </button>
+
+                <p class="wa-info">
+                    Tombol ini akan membuka WhatsApp
+                    untuk membalas pesan.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            <div class="footer-heart">
+                ♡
+            </div>
+
+            <p>
+                Made with love by Alid
+            </p>
+
+            <span>
+                Untuk Kim.
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- MUSIK -->
+    <audio id="music" loop>
+        <source src="About You - The 1975.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
